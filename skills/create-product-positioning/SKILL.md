@@ -1,5 +1,5 @@
 ---
-name: saas-positioning
+name: create-product-positioning
 description: "SaaS/AI product positioning generator using Alexander Estner's 3-Step Positioning Framework. Given information about a product (what it does, target audience, market maturity, competitors), this skill produces multiple positioning options with primary anchors, secondary differentiators, and clear positioning statements. Use this skill whenever the user mentions positioning, go-to-market strategy, GTM, product messaging, competitive positioning, market positioning, value proposition, how to describe their product, or needs help articulating what their SaaS/AI product is. Also trigger when users ask about differentiating their product, choosing a positioning angle, or writing a positioning statement."
 ---
 
